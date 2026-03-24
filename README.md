@@ -1,16 +1,20 @@
-## Hi there 👋
+## Hi, I'm marquesByte 👋
 
-<!--
-**marquesbyte/marquesbyte** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Computer Science student passionate about understanding how things work "under the hood" — from logic gates to complex algorithms.
 
-Here are some ideas to get you started:
+### 🛠️ What I'm up to:
+- 💻 **C++**: Diving deep into pointers and memory management (and loving it).
+- 🐍 **Python**: Leveraging it for automation and building my path towards Data Science and Web Development.
+- 🏗️ **Architecture**: Exploring the world of Opcodes and CPU organization.
+- 📐 **Mathematics**: Applying Analytical logic to solve real-world computational problems.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+
+### 🚀 My Learning Stack:
+| Area | Technologies / Concepts |
+| :--- | :--- |
+| **Languages** | `C++`, `Python`, `JavaScript` (loading...) |
+| **Theory** | Theory of Computation, Algorithms, Data Structures |
+| **Tools** | `Git`, `GitHub`, `VS Code`, `Linux` |
+
